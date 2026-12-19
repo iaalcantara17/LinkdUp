@@ -21,7 +21,7 @@
     "googleapis": "^186.0.0",
     "helmet": "^8.0.0",
     "morgan": "^1.10.0",
-    "zod": "^3.23.8"
+    "zod": "^4.6.6"
   },
   "engines": {
     "node": "22.x"
