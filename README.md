@@ -162,7 +162,15 @@ Prerequisites: Node.js 22, a Supabase project, and a Google Cloud project with P
 
 ## Credits and context
 
-Built by a five-person team for the NJIT CS/IT 491 capstone (Spring 2026, 2nd place). Israel Alcantara was the backend engineer. Luis Duarte led the team and managed the project. Yash Amin, Joshua Hernandez and Nekhi Glover helped test and debug before the showcase and produced the midterm video.
+Built by a five-person team for the NJIT CS/IT 491 capstone (Spring 2026, 2nd place). Each of us was assigned a role during the project.
+
+- **Israel Alcantara, Backend.** Built the server, the database and the deployment.
+- **Yash Amin, UX & Business Logic.** Covered how the app should feel to use and how its rules should work.
+- **Luis Duarte, Project Manager.** Ran planning and the Jira board, gave our TA weekly updates, and caught our misread of the voting rule.
+- **Nekhi Glover, Integration & Testing.** Tested how the app's parts worked together, from the screens to the server.
+- **Joshua Hernandez, Frontend QA.** Tested the app's screens and flows for bugs before the showcase.
+
+We planned the app together from January to March, including the features, the tech stack, the Jira board and the Figma mockup. Every one of us presented in the midterm video, tested and debugged before the showcase, and wrote a chapter of the final report.
 
 The app is built and tested on the web. Vercel Analytics is enabled on the web app for page views. Open issues are listed in [docs/KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md).
 
